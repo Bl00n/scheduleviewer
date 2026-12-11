@@ -31,6 +31,7 @@ select { min-width:160px; }
 .game-box { padding:18px; background:var(--surface); border:1px solid var(--line); border-radius:9px; }
 .game-box h1 { font-size:23px; margin:0 0 6px; }
 .game-box p { color:var(--muted); margin:4px 0 14px; }
+.local-game-frame { display:block; width:100%; height:min(78vh,700px); min-height:420px; border:1px solid var(--line); border-radius:7px; background:#161922; }
 .game-controls { display:flex; gap:8px; flex-wrap:wrap; margin:12px 0; }
 .score-row { display:flex; gap:20px; font-weight:650; margin:12px 0; }
 #board2048 { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; width:min(100%,420px); margin:auto; padding:8px; background:var(--soft); border-radius:8px; touch-action:none; }
