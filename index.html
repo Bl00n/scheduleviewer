@@ -26,6 +26,8 @@
         <option value="all">All categories</option>
         <option value="arcade">Arcade</option>
         <option value="puzzle">Puzzle</option>
+        <option value="racing">Racing</option>
+        <option value="simulation">Simulation</option>
       </select>
       <button id="favorites-filter" class="button secondary" type="button" aria-pressed="false">Favourites</button>
     </div>
@@ -45,6 +47,21 @@
         <div class="card-heading"><span class="game-icon" aria-hidden="true">▦</span><button class="favorite" data-favorite="memory" aria-label="Add Memory Match to favourites" aria-pressed="false">☆</button></div>
         <h2>Memory Match</h2><p>Flip cards and find every pair.</p>
         <a class="button play" href="games/memory.html">Play</a>
+      </article>
+      <article class="game-card" data-title="Space Invaders" data-category="arcade">
+        <div class="card-heading"><span class="game-icon" aria-hidden="true">👾</span><button class="favorite" data-favorite="space-invaders" aria-label="Add Space Invaders to favourites" aria-pressed="false">☆</button></div>
+        <h2>Space Invaders</h2><p>Defend the planet from waves of invaders.</p>
+        <a class="button play" href="games/space-invaders/index.html">Play</a>
+      </article>
+      <article class="game-card" data-title="Gaia Maker" data-category="simulation">
+        <div class="card-heading"><span class="game-icon" aria-hidden="true">🌍</span><button class="favorite" data-favorite="gaia-maker" aria-label="Add Gaia Maker to favourites" aria-pressed="false">☆</button></div>
+        <h2>Gaia Maker</h2><p>Terraform a planet and shape its life.</p>
+        <a class="button play" href="games/gaia-maker.html">Details &amp; play</a>
+      </article>
+      <article class="game-card" data-title="Varooom 3D" data-category="racing">
+        <div class="card-heading"><span class="game-icon" aria-hidden="true">🏎</span><button class="favorite" data-favorite="varooom-3d" aria-label="Add Varooom 3D to favourites" aria-pressed="false">☆</button></div>
+        <h2>Varooom 3D</h2><p>A 3D racing game for Game Boy Advance.</p>
+        <a class="button play" href="games/varooom-3d.html">Details &amp; play</a>
       </article>
       <p id="empty-state" class="empty-state" hidden>No games match those filters.</p>
     </section>
